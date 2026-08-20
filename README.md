@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Persistent Priority Queue — JavaScript
 
 ## Overview
@@ -138,3 +139,6 @@ node test_module.js
 ```
 
 No `npm install` is required because the project does not use any external packages.
+=======
+# persistent-priority-queue
+>>>>>>> 89f0466b56e04193d69732b38fec74406ebe0697
